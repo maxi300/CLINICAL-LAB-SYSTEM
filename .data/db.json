@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "id": "11111111-1111-1111-1111-111111111111",
+      "email": "admin@lab.com",
+      "password": "demo123",
+      "fullName": "Administrador",
+      "role": "admin",
+      "phone": "+34 600 111 111"
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222222",
+      "email": "recepcion@lab.com",
+      "password": "demo123",
+      "fullName": "María García",
+      "role": "receptionist",
+      "phone": "+34 600 222 222"
+    },
+    {
+      "id": "33333333-3333-3333-3333-333333333333",
+      "email": "tecnico@lab.com",
+      "password": "demo123",
+      "fullName": "Juan López",
+      "role": "technician",
+      "phone": "+34 600 333 333"
+    },
+    {
+      "id": "44444444-4444-4444-4444-444444444444",
+      "email": "doctor@lab.com",
+      "password": "demo123",
+      "fullName": "Dra. Patricia Ruiz",
+      "role": "doctor",
+      "phone": "+34 600 444 444"
+    },
+    {
+      "id": "55555555-5555-5555-5555-555555555555",
+      "email": "paciente@lab.com",
+      "password": "demo123",
+      "fullName": "Carlos Rodríguez",
+      "role": "patient",
+      "phone": "+34 600 555 555"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p1",
+      "firstName": "Carlos",
+      "lastName": "Rodríguez",
+      "email": "carlos@example.com",
+      "phone": "+34 600 555 555",
+      "dateOfBirth": "1985-03-15",
+      "gender": "M",
+      "address": "Calle Principal 123",
+      "city": "Madrid",
+      "state": "Madrid",
+      "zipCode": "28001",
+      "emergencyContact": "Ana Rodríguez",
+      "emergencyPhone": "+34 600 666 666",
+      "createdAt": "2026-02-16T00:00:00Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "name": "Hemograma Completo",
+      "code": "HC001",
+      "category": "Hematología",
+      "price": 25
+    },
+    {
+      "id": "t2",
+      "name": "Química Sanguínea",
+      "code": "QS002",
+      "category": "Química Clínica",
+      "price": 35
+    }
+  ],
+  "orders": [
+    {
+      "id": "0546eb80-4103-4404-a075-72902dcc0356",
+      "patientId": "p1",
+      "doctorId": null,
+      "orderDate": "2026-02-17T00:19:59.634Z",
+      "status": "pending",
+      "notes": null
+    },
+    {
+      "id": "432bb245-af7d-4fce-afea-f2175e1bf5f0",
+      "patientId": "p1",
+      "doctorId": null,
+      "orderDate": "2026-02-17T00:19:33.210Z",
+      "status": "pending",
+      "notes": "el seria el primero en hacerse los examenes"
+    }
+  ],
+  "order_items": [
+    {
+      "id": "d8d25789-7998-42b3-9d4d-3bef2a9c87d4",
+      "orderId": "432bb245-af7d-4fce-afea-f2175e1bf5f0",
+      "testId": "t1",
+      "status": "pending"
+    },
+    {
+      "id": "f4ca3c52-6913-4505-9500-351386d00576",
+      "orderId": "432bb245-af7d-4fce-afea-f2175e1bf5f0",
+      "testId": "t2",
+      "status": "pending"
+    },
+    {
+      "id": "623fc804-256c-4b93-8688-b0fea9331be5",
+      "orderId": "0546eb80-4103-4404-a075-72902dcc0356",
+      "testId": "t2",
+      "status": "pending"
+    },
+    {
+      "id": "0c5f9455-b8cc-46ea-a3ea-987fe4675381",
+      "orderId": "0546eb80-4103-4404-a075-72902dcc0356",
+      "testId": "t1",
+      "status": "pending"
+    }
+  ],
+  "results": [
+    {
+      "id": "dfb20527-607f-481b-97b0-8468b395d4f3",
+      "orderItemId": "0546eb80-4103-4404-a075-72902dcc0356-t1",
+      "sampleId": null,
+      "result": "peligro",
+      "resultNumeric": "123",
+      "unit": "mg",
+      "referenceRangeMin": "123",
+      "referenceRangeMax": "123",
+      "status": "completed",
+      "technicianId": "33333333-3333-3333-3333-333333333333",
+      "createdAt": "2026-02-17T00:22:11.222Z"
+    }
+  ]
+}

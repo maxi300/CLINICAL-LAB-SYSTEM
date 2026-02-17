@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "11111111-1111-1111-1111-111111111111",
+      "email": "admin@lab.com",
+      "password": "demo123",
+      "fullName": "Administrador",
+      "role": "admin",
+      "phone": "+34 600 111 111"
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222222",
+      "email": "recepcion@lab.com",
+      "password": "demo123",
+      "fullName": "María García",
+      "role": "receptionist",
+      "phone": "+34 600 222 222"
+    },
+    {
+      "id": "33333333-3333-3333-3333-333333333333",
+      "email": "tecnico@lab.com",
+      "password": "demo123",
+      "fullName": "Juan López",
+      "role": "technician",
+      "phone": "+34 600 333 333"
+    },
+    {
+      "id": "44444444-4444-4444-4444-444444444444",
+      "email": "doctor@lab.com",
+      "password": "demo123",
+      "fullName": "Dra. Patricia Ruiz",
+      "role": "doctor",
+      "phone": "+34 600 444 444"
+    },
+    {
+      "id": "55555555-5555-5555-5555-555555555555",
+      "email": "paciente@lab.com",
+      "password": "demo123",
+      "fullName": "Carlos Rodríguez",
+      "role": "patient",
+      "phone": "+34 600 555 555"
+    }
+  ]
+  ,
+  "patients": [
+    {
+      "id": "p1",
+      "firstName": "Carlos",
+      "lastName": "Rodríguez",
+      "email": "carlos@example.com",
+      "phone": "+34 600 555 555",
+      "dateOfBirth": "1985-03-15",
+      "gender": "M",
+      "address": "Calle Principal 123",
+      "city": "Madrid",
+      "state": "Madrid",
+      "zipCode": "28001",
+      "emergencyContact": "Ana Rodríguez",
+      "emergencyPhone": "+34 600 666 666",
+      "createdAt": "2026-02-16T00:00:00Z"
+    }
+  ],
+  "tests": [
+    { "id": "t1", "name": "Hemograma Completo", "code": "HC001", "category": "Hematología", "price": 25.00 },
+    { "id": "t2", "name": "Química Sanguínea", "code": "QS002", "category": "Química Clínica", "price": 35.00 }
+  ],
+  "orders": [],
+  "order_items": [],
+  "results": []
+}

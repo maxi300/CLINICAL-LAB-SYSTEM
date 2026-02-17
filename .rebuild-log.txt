@@ -1,0 +1,287 @@
+﻿v22.19.0
+10.29.3
+---ROOT DIR---
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:25                .next                        
+d-----        16/02/2026     15:40                app                          
+d-----        16/02/2026     15:40                components                   
+d-----        16/02/2026     15:40                hooks                        
+d-----        16/02/2026     15:40                lib                          
+d-----        16/02/2026     16:24                node_modules                 
+d-----        16/02/2026     15:40                scripts                      
+d-----        16/02/2026     15:40                styles                       
+-a----        16/02/2026     15:40            187 .gitignore                   
+-a----        16/02/2026     16:28             38 .rebuild-log.txt             
+-a----        16/02/2026     15:40            427 components.json              
+-a----        16/02/2026     16:25            257 next-env.d.ts                
+-a----        16/02/2026     15:40            181 next.config.mjs              
+-a----        16/02/2026     15:40           2428 package.json                 
+-a----        16/02/2026     15:40         141542 pnpm-lock.yaml               
+-a----        16/02/2026     15:40            144 postcss.config.mjs           
+-a----        16/02/2026     15:40           5634 README.md                    
+-a----        16/02/2026     15:40           3430 SETUP.md                     
+-a----        16/02/2026     15:40           5834 TROUBLESHOOTING.md           
+-a----        16/02/2026     16:25            696 tsconfig.json                
+
+
+---PNPM DIR LIST---
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:23                node_modules                 
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:24                better-sqlite3               
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:23                deps                         
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\deps
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:23                sqlite3                      
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\deps\sqlite3
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22        9028526 sqlite3.c                    
+-a----        16/02/2026     16:22         641889 sqlite3.h                    
+-a----        16/02/2026     16:22          38149 sqlite3ext.h                 
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\deps
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22           1584 common.gypi                  
+-a----        16/02/2026     16:22            897 copy.js                      
+-a----        16/02/2026     16:22           1095 defines.gypi                 
+-a----        16/02/2026     16:22           3397 download.sh                  
+-a----        16/02/2026     16:22           2543 sqlite3.gyp                  
+-a----        16/02/2026     16:22            588 test_extension.c             
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:23                lib                          
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\lib
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:23                methods                      
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\lib\methods
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22           1932 aggregate.js                 
+-a----        16/02/2026     16:22           2380 backup.js                    
+-a----        16/02/2026     16:22           1396 function.js                  
+-a----        16/02/2026     16:22            174 inspect.js                   
+-a----        16/02/2026     16:22            536 pragma.js                    
+-a----        16/02/2026     16:22            625 serialize.js                 
+-a----        16/02/2026     16:22           7144 table.js                     
+-a----        16/02/2026     16:22           2663 transaction.js               
+-a----        16/02/2026     16:22           1145 wrappers.js                  
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\lib
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22           4116 database.js                  
+-a----        16/02/2026     16:22            110 index.js                     
+-a----        16/02/2026     16:22            717 sqlite-error.js              
+-a----        16/02/2026     16:22            331 util.js                      
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:24                node_modules                 
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\node_modules
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:28                .bin                         
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\node_modules\.bin
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:28           1134 prebuild-install             
+-a----        16/02/2026     16:28            914 prebuild-install.CMD         
+-a----        16/02/2026     16:28           1747 prebuild-install.ps1         
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:23                src                          
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3\src
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22         130851 better_sqlite3.cpp           
+-a----        16/02/2026     16:22          43854 better_sqlite3.hpp           
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\better-sqlite3
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22            943 binding.gyp                  
+-a----        16/02/2026     16:22           1078 LICENSE                      
+-a----        16/02/2026     16:22           1492 package.json                 
+-a----        16/02/2026     16:22           5156 README.md                    
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d----l        16/02/2026     16:22                bindings                     
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\bindings
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22           5986 bindings.js                  
+-a----        16/02/2026     16:22           1108 LICENSE.md                   
+-a----        16/02/2026     16:22            660 package.json                 
+-a----        16/02/2026     16:22           3476 README.md                    
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d----l        16/02/2026     16:22                prebuild-install             
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\prebuild-install
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:24                node_modules                 
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\prebuild-install\node_modules
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+d-----        16/02/2026     16:24                .bin                         
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\prebuild-install\node_modules\.bin
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:24           1078 rc                           
+-a----        16/02/2026     16:24            858 rc.CMD                       
+-a----        16/02/2026     16:24           1719 rc.ps1                       
+
+
+    Directorio: C:\Users\max_r\Documents\clinical-lab-system\node_modules\.pnpm
+    \better-sqlite3@9.6.0\node_modules\prebuild-install
+
+
+Mode                 LastWriteTime         Length Name                         
+----                 -------------         ------ ----                         
+-a----        16/02/2026     16:22           1128 asset.js                     
+-a----        16/02/2026     16:22           2304 bin.js                       
+-a----        16/02/2026     16:22           6287 CHANGELOG.md                 
+-a----        16/02/2026     16:22            218 CONTRIBUTING.md              
+-a----        16/02/2026     16:22           4098 download.js                  
+-a----        16/02/2026     16:22            355 error.js                     
+-a----        16/02/2026     16:22           1079 help.txt                     
+-a----        16/02/2026     16:22             41 index.js                     
+-a----        16/02/2026     16:22           1079 LICENSE                      
+-a----        16/02/2026     16:22            627 log.js                       
+-a----        16/02/2026     16:22           1953 package.json                 
+-a----        16/02/2026     16:22           1147 proxy.js                     
+-a----        16/02/2026     16:22           2133 rc.js                        
+-a----        16/02/2026     16:22           7451 README.md                    
+-a----        16/02/2026     16:22           4280 util.js                      
+
+
+---REBUILD---
+---END---
